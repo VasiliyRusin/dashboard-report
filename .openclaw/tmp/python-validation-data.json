@@ -1,0 +1,92 @@
+{
+  "grand_total_hours": 4821.55,
+  "grand_total_sp": 6983.0,
+  "total_ticket_entries": 1021,
+  "developers": {
+    "Valeria Grigoreva": {
+      "hours": 963.75,
+      "sp": 610.0,
+      "tickets": 111
+    },
+    "Oleg Kirillov": {
+      "hours": 621.83,
+      "sp": 664.0,
+      "tickets": 62
+    },
+    "Oleg Kapranov": {
+      "hours": 616.0,
+      "sp": 584.0,
+      "tickets": 53
+    },
+    "Ilya Vegner": {
+      "hours": 495.8,
+      "sp": 514.0,
+      "tickets": 68
+    },
+    "Daniil Fokin": {
+      "hours": 424.83,
+      "sp": 539.0,
+      "tickets": 77
+    },
+    "Rodion Donetsky": {
+      "hours": 385.0,
+      "sp": 338.0,
+      "tickets": 59
+    },
+    "Alexander Denisov": {
+      "hours": 347.67,
+      "sp": 607.0,
+      "tickets": 88
+    },
+    "Lusine Sarkisyan": {
+      "hours": 341.5,
+      "sp": 1271.0,
+      "tickets": 203
+    },
+    "Evgeniy Polosukhin": {
+      "hours": 260.58,
+      "sp": 331.0,
+      "tickets": 41
+    },
+    "Valentina Krasnopeeva": {
+      "hours": 176.75,
+      "sp": 788.0,
+      "tickets": 128
+    },
+    "Kirill Mozalev": {
+      "hours": 132.25,
+      "sp": 484.0,
+      "tickets": 85
+    },
+    "Denis Sedyahin": {
+      "hours": 45.5,
+      "sp": 45.0,
+      "tickets": 14
+    },
+    "Julia Alekhina": {
+      "hours": 7.0,
+      "sp": 8.0,
+      "tickets": 1
+    },
+    "Eugene Kuksov": {
+      "hours": 2.0,
+      "sp": 19.0,
+      "tickets": 2
+    },
+    "Elisey Kravchuk": {
+      "hours": 1.08,
+      "sp": 4.0,
+      "tickets": 1
+    },
+    "Timur Yuldashev": {
+      "hours": 0.0,
+      "sp": 18.0,
+      "tickets": 5
+    },
+    "Vasily Rusin": {
+      "hours": 0.0,
+      "sp": 159.0,
+      "tickets": 23
+    }
+  }
+}
